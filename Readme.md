@@ -16,7 +16,7 @@
 </picture>
 &nbsp;&nbsp;
 
-## Support:
+## :paperclip: Support:
 <p><a href="https://www.buymeacoffee.com/jono420"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="jono420" /></a><a href="https://ko-fi.com/jono420"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="jono420" /></a></p>&nbsp;&nbsp;&nbsp;&nbsp;
 
 &nbsp;&nbsp;
@@ -27,13 +27,13 @@
 - Currently open to new jobs or opportunities.
 
 
-## 🧠 My Focus Areas
+## :brain: My Main Disciplines
 - Data Engineering
 - AI/ML (especially Local)
 - Software Engineering
 
 
-## 📊 GitHub Stats & Trophies
+## :bar_chart: GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/jono120">
     <img height="168" src="https://github-stats-extended.vercel.app/api?username=jono120&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub Stats" />
@@ -44,7 +44,7 @@
 </p>
 
 
-## 🛠️ Languages & Tools
+## :toolbox: Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
@@ -156,7 +156,7 @@
   <img src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg" alt="GitLab" width="40" />
 </p>
 
-## Statistics
+## :chart_with_upwards_trend: Statistics
 <div align="center">
 <a href="https://github.com/jono120">
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jono120&theme=date_night&animation=draw" alt="Profile Stats"  height="180em" />
