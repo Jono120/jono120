@@ -1,5 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Jonathan%20Lake&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%2FData%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
 
+## :pushpin: About Me
+- Thought it was time I did one of these :laugh:
+- Pronouns: They/them, I'm non-binary so please respect that :rainbow_flag: :person: :technologist:
+- I'm currently learning/working on Databricks ETL/pipelines/development/application management certifications
+- I'm looking for new opportunities to develop skills further in software engineering, data engineering or AI workloads
+- Currently open to new jobs or opportunities.
+
 ## :link: Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/jonathan-l-439b4a123/">
@@ -21,10 +28,7 @@
 
 &nbsp;&nbsp;
 
-## :pushpin: About Me
-- I'm currently learning/working on Databricks ETL/pipelines/development/application management
-- I'm looking for new opportunities to develop skills further in software engineering, data engineering or AI workloads
-- Currently open to new jobs or opportunities.
+
 
 
 ## :brain: My Main Disciplines
