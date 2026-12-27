@@ -39,10 +39,6 @@
     <img height="168" src="https://github-stats-extended.vercel.app/api?username=jono120&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com/?user=jono120&theme=monokai&hide_border=true&cache_seconds=86400" alt="jono120's GitHub Streak" width="49%" />
 </p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=jono120&theme=monokai&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Jonathan Lake's GitHub Trophies" />
-</p>
-
 
 ## :toolbox: Languages & Tools
 
@@ -170,5 +166,5 @@
 <!-- Profile Details -->
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jono120&theme=date_night&animation=draw" alt="Profile Details" height="180em" />
 <!-- Top Languages -->
-<img align="center"src="https://github-stats-extended.vercel.app/api/top-langs?username=jono120&layout=compact&langs_count=6&theme=date_night" alt="Top Languages" height="180em"  />
+<img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=jono120&layout=compact&langs_count=6&theme=date_night" alt="Top Languages" height="180em"  />
 </div>
