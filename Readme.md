@@ -37,10 +37,10 @@
 <p align="center">
   <a href="https://github.com/jono120">
     <img height="168" src="https://github-stats-extended.vercel.app/api?username=jono120&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=jono120&theme=gruvbox&hide_border=true&cache_seconds=86400" alt="jono120's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=jono120&theme=monokai&hide_border=true&cache_seconds=86400" alt="jono120's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=jono120&theme=gruvbox&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Jonathan Lake's GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=jono120&theme=monokai&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Jonathan Lake's GitHub Trophies" />
 </p>
 
 
@@ -158,11 +158,17 @@
 
 ## :chart_with_upwards_trend: Statistics
 <div align="center">
+<!-- Profile Stats -->
 <a href="https://github.com/jono120">
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jono120&theme=date_night&animation=draw" alt="Profile Stats"  height="180em" />
+<!-- Top Committed Languages -->
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jono120&theme=date_night&animation=draw" alt="Most Committed Languages" height="180em" />
+<!-- Top Committed Languages -->
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jono120&theme=date_night&animation=draw" alt="Top Languages Worked"  height="180em" />
-<img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jono120&theme=date_night&animation=draw&utcOffset=12" alt="Most Productive Times"  height="180em" />
+<!-- Most Productive Time -->
+<img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jono120&theme=date_night&animation=draw&timeZone=NZ" alt="Most Productive Times"  height="180em" />
+<!-- Profile Details -->
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jono120&theme=date_night&animation=draw" alt="Profile Details" height="180em" />
+<!-- Top Languages -->
 <img align="center"src="https://github-stats-extended.vercel.app/api/top-langs?username=jono120&layout=compact&langs_count=6&theme=date_night" alt="Top Languages" height="180em"  />
 </div>
